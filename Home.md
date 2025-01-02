@@ -1,5 +1,5 @@
 # SLAM Dataset Format
 
-[[Design Philosophy|Design]]
+[[Getting Started|Getting-Started]]
 
-[[Getting Started|GettingStarted]]
+[[Design Philosophy|Design-Philosophy]]
