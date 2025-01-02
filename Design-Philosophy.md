@@ -3,6 +3,6 @@ SDF utilizes a plugin structure to increase flexibility and robustness to new se
 
 ## Sensor Plugins
 Sensor plugins must implement the following interfaces:
-* createSensorInstance() => std::shared_ptr<Sensor>
+* createSensorInstance() => std::shared_ptr\<Sensor\>
 
 ## Analysis Plugins
